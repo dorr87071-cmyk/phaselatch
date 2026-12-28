@@ -1,8 +1,0 @@
-slot1=8CV
-slot2=L98
-slot3=FM
-slot4=ayU
-K=SHA256(UTF8(delete.subject))
-LF=0
-op=XOR / key.raw=32 / data.hex
-85ea863208290e0a9d2e98551ec48ea8dc9458677973c8652431bd4a6ce7e8cc
