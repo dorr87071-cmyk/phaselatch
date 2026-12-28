@@ -1,7 +1,0 @@
-RX-03
-channel=gamma
-frequency=2080
-encoding=base64
-payload=Q0hBTk5FTCBESVNBQkxFRA==
-timestamp=1704067200
-sync=FAILED
