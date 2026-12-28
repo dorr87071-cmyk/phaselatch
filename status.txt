@@ -1,0 +1,8 @@
+RX-01
+channel=alpha
+frequency=1440
+offset=0xFF
+buffer=4E554C4C
+checksum=0xDEADBEEF
+sequence=17,04,19,00
+status=CRC_FAIL
