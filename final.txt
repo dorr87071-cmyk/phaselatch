@@ -1,0 +1,8 @@
+RX-05
+cipher=AES-256-CBC
+pad=PKCS7
+key=ASCII(A[8]||B[8]||CW[16])
+join=empty
+iv.hex=572fd139aca4f03066b99e175abc821d
+ct.base64=O3liJsr7YtHA3JFb1b33padppvHS9MG+vEuIl58EJOs=
+expect=FLAG{...}
