@@ -3,6 +3,7 @@ cipher=AES-256-CBC
 pad=PKCS7
 key=ASCII(A[8]||B[8]||CW[16])
 join=empty
-iv.hex=572fd139aca4f03066b99e175abc821d
-ct.base64=O3liJsr7YtHA3JFb1b33padppvHS9MG+vEuIl58EJOs=
+output=UTF-8
+iv.hex=b9018fafffa6c7eb7b9dc3d5c8054ad2
+ct.base64=L6IdHpD/JJMI35zaHFDdpn4tqs57DoAXWjoioKEfLIwphIw0YvvOW+lm+HHJ7PDLo6LyDI7zyxyb2doAay6+j1Ep4ZNPPNRnlmiPrxdyBLJK0rhiUDIlkgq190dIo19iKvmiZATb0UAEQvbC6VDlOcIFkonEXhoRhgglKLtJIlgOCRHzGUAn25JmwYGgLt1RcP6s7mfj33B6wKbQhMfwFpXw0Hu5EkfXpoOVVJ9mSE3zoN01Kt+gLjdhog6/1fihXXLJEF81EZf2HH34W4AUWdhbrR56RHBJLE5sGCUGUp1KcYws3jqPUWwu6j4YJUjy78aMmkE+McSaJ3SAtQpJag==
 expect=FLAG{...}
